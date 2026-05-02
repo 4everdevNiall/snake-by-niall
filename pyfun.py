@@ -13,7 +13,7 @@ font = pygame.font.SysFont("Comic Sans", 24) # for styles within this font, appl
 
 snake = [(100, 100)] # it holds values for its head and body segments, in a list as more positions will be appended
 food = (random.randint(0, 29) * 20, random.randint(0,29) * 20) # creates a variable for food spawns in random, accessible areas that snap to the green box grid, and to spawn within game boundaries
-dx = 30 # how much the green square moves horizontally each frame
+dx = 20 # how much the green square moves horizontally each frame
 dy = 0 # how much the green square moves vertically each frame
 score = 0 # defines the starting score
 game_over = False # the on and off switch the game stream
